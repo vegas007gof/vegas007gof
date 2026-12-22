@@ -12,6 +12,12 @@ Telegram-бот, который превращает фото-референс �
 
 `Python` `aiogram` `Gemini` `SQLite` `Telegram bot`
 
+### [Pult](https://github.com/vegas007gof/pult)
+
+Удалённое управление Windows-компьютером из браузера. Человек запускает агент и передаёт код, помощник вводит его на сайте и после подтверждения видит экран, двигает мышью и печатает текст. Внутри Windows-агент на Python, FastAPI-сервер и веб-просмотрщик.
+
+`Python` `FastAPI` `WebSocket` `Windows`
+
 ### [Бюро разрешений](https://github.com/vegas007gof/permit-bureau)
 
 Канцелярский симулятор для Яндекс.Игр: выбираешь предмет прошения, заполняешь бланк и получаешь отказ по случайной причине. В игре 120 причин отказа, 12 печатей, звания и сохранение прогресса через Yandex Games SDK.
@@ -40,7 +46,7 @@ Django-сервис записи к специалистам: филиалы, с
 
 ## Стек
 
-Python, Django, JavaScript, HTML/CSS, PHP, Symfony, MySQL, SQLite, aiogram, Gemini.
+Python, Django, FastAPI, WebSocket, JavaScript, HTML/CSS, PHP, Symfony, MySQL, SQLite, aiogram, Gemini, Windows.
 
 ## Ещё
 
