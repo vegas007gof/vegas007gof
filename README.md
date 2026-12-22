@@ -1,8 +1,16 @@
 # Привет!
 
-Собираю веб-приложения, игры и внутренние инструменты. Ниже проекты, которые прошли путь от идеи до рабочей версии.
+Собираю веб-приложения, игры, Telegram-боты и AI-инструменты. Ниже проекты, которые прошли путь от идеи до рабочей версии.
 
 ## Проекты
+
+### [Re:Prompt](https://github.com/vegas007gof/re-prompt)
+
+Telegram-бот, который превращает фото-референс в промпт для Midjourney, Flux/SDXL и Kling/Runway. Разбирает сцену, свет, ракурс и стиль и отдаёт три готовых промпта на английском. Есть дневной лимит, история, статистика и demo-режим.
+
+<img src="https://raw.githubusercontent.com/vegas007gof/re-prompt/main/docs/telegram-preview.png" width="560" alt="Пример диалога с Re:Prompt">
+
+`Python` `aiogram` `Gemini` `SQLite` `Telegram bot`
 
 ### [Бюро разрешений](https://github.com/vegas007gof/permit-bureau)
 
@@ -32,7 +40,7 @@ Django-сервис записи к специалистам: филиалы, с
 
 ## Стек
 
-Python, Django, JavaScript, HTML/CSS, PHP, Symfony, MySQL, SQLite.
+Python, Django, JavaScript, HTML/CSS, PHP, Symfony, MySQL, SQLite, aiogram, Gemini.
 
 ## Ещё
 
