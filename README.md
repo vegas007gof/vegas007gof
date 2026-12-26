@@ -12,6 +12,16 @@ Telegram-бот, который превращает фото-референс �
 
 `Python` `aiogram` `Gemini` `SQLite` `Telegram bot`
 
+### [Турбо Атлет](https://github.com/vegas007gof/turbo-athlete)
+
+3D-игра для VK Games: спортивный зал, беговая дорожка, бассейн с обгонами, штанга, турник и боксёрская груша. Бесконечная прокачка, трейлы с множителями, гардероб и реклама за награду. Вышла в VK и доступна в браузере.
+
+[Играть в VK](https://vk.ru/app54996687) · [Играть в браузере](https://vegas007gof.github.io/turbo-athlete/)
+
+<img src="https://raw.githubusercontent.com/vegas007gof/turbo-athlete/main/promo/big-snippet-1120x630.png" width="640" alt="Турбо Атлет — бег">
+
+`JavaScript` `Three.js` `VK Bridge` `Vite`
+
 ### [Pult](https://github.com/vegas007gof/pult)
 
 Прямое удалённое управление между двумя Windows-компьютерами. Оба запускают одно приложение: хост показывает 16-символьный адрес, второй вводит его и после подтверждения управляет экраном, мышью и клавиатурой. Пароль позволяет подключаться без запроса. Браузера и центрального сервера нет.
@@ -48,7 +58,7 @@ Django-сервис записи к специалистам: филиалы, с
 
 ## Стек
 
-Python, Django, FastAPI, WebSocket, JavaScript, HTML/CSS, PHP, Symfony, MySQL, SQLite, aiogram, Gemini, Windows.
+Python, Django, FastAPI, WebSocket, JavaScript, HTML/CSS, PHP, Symfony, MySQL, SQLite, aiogram, Gemini, Three.js, Vite, Windows.
 
 ## Ещё
 
